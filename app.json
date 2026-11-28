@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "ERANITOR",
+    "slug": "eranitor",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFF5E8",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.eranitor.app"
+    },
+    "android": {
+      "package": "com.eranitor.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF5E8",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": true,
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-notifications",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#FFF5E8"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "98831266-5881-4ebc-92ac-2eeab23b5d37"
+      }
+    },
+    "owner": "riyyy"
+  }
+}
